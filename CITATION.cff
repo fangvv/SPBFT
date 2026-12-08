@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "If you use this code in your research, please cite the paper below."
+title: "SPBFT"
+type: "software"
+authors:
+  - name: "方维维"
+  - name: "王子岳"
+  - name: "宋慧丽"
+  - name: "王云鹏"
+  - name: "丁毅"
+repository-code: "https://github.com/fangvv/SPBFT"
+url: "https://fangvv.github.io/SPBFT/"
+preferred-citation:
+  type: "article"
+  title: "一种面向区块链的优化PBFT共识算法"
+  authors:
+    - name: "方维维"
+    - name: "王子岳"
+    - name: "宋慧丽"
+    - name: "王云鹏"
+    - name: "丁毅"
+  journal: "北京交通大学学报"
+  year: 2019
+  volume: "43"
+  issue: "5"
+  start: "58"
+  end: "64"

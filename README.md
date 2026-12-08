@@ -99,12 +99,12 @@ mvn exec:java -Dexec.mainClass="com.pbft.HQMain"
 FANG Weiwei, WANG Ziyue, SONG Huili, WANG Yunpeng, DING Yi. An optimized PBFT consensus algorithm for blockchain. Beijing Jiaotong University, 2019, 43(5): 58-64.
 
     @article{方维维2019一种面向区块链的优化,
-    title={一种面向区块链的优化 PBFT 共识算法},
+    title={一种面向区块链的优化PBFT共识算法},
     author={方维维 and 王子岳 and 宋慧丽 and 王云鹏 and 丁毅},
     journal={北京交通大学学报},
     volume={43},
     number={5},
-    pages={58},
+    pages={58--64},
     year={2019}
   }
 
